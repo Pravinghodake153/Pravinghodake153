@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svgg" alt="Animated colorful profile banner: Hi, I'm Pravin Ghodake, student developer building web applications and AI-powered ideas" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Animated colorful profile banner: Hi, I'm Pravin Ghodake, student developer building web applications and AI-powered ideas" width="100%" />
 </p>
 
 ## About Me
