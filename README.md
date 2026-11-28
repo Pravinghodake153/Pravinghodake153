@@ -1,9 +1,6 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=700&color=36BCF7&center=true&vCenter=true&width=850&lines=Building+useful+web+experiences;Exploring+AI-powered+products;Learning+by+shipping+and+improving" alt="Animated introduction: building web experiences, exploring AI, and learning by shipping" />
+  <img src="assets/profile-banner.svg" alt="Animated colorful profile banner: Hi, I'm Pravin Ghodake, student developer building web applications and AI-powered ideas" width="100%" />
 </p>
-
-<h1 align="center">Hi, I'm Pravin Ghodake 👋</h1>
-<p align="center">Student developer · Web applications · AI-powered ideas · Bengaluru, India</p>
 
 ## About Me
 
