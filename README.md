@@ -32,6 +32,7 @@ These represent technologies present in my projects and learning—not a claim o
 - **[Patient Case Taking Software](https://github.com/Pravinghodake153/Patient-Case-Taking-Software):** a digital clinical-history workflow developed around a Smart India Hackathon problem statement.
 - **[RAG Research Assistant](https://github.com/Pravinghodake153/Pravin_Project_7):** a question-answering project designed to ground responses in a research paper.
 - **[n8n Travel Planner](https://github.com/Pravinghodake153/n8n-Travel-Planner):** a travel-planning project exploring workflow automation.
+- **and more.....**
 
 ## How I Solve Problems
 
